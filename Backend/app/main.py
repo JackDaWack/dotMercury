@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-import config
+import Backend.app.config as config
 
 settings = config.get_settings()
 app = FastAPI()
